@@ -1,0 +1,401 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Form Pembaharuan Peringkat Kesejahteraan Keluarga Nasional</title>
+
+<style>
+:root {
+  --maroon: #934b4a;
+  --line: #b9aaa4;
+  --paper: #ffffff;
+  --ink: #292321;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  color: var(--ink);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.toolbar {
+  padding: 12px;
+  text-align: center;
+  background: white;
+}
+
+button {
+  background: #333333;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 22px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.page {
+  width: 297mm;
+  height: 210mm;
+  min-height: 210mm;
+  margin: auto;
+  padding: 5mm 6mm;
+  background: #ffffff;
+}
+
+h1 {
+  text-align: center;
+  font-size: 14pt;
+  margin: 0 0 5mm;
+  font-weight: bold;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+td, th {
+  border: 1px solid var(--line);
+  padding: 2px 5px;
+  font-size: 8.2pt;
+  vertical-align: middle;
+}
+
+.band {
+  background: var(--maroon);
+  color: white;
+  text-align: center;
+  font-size: 8.5pt;
+  font-weight: bold;
+  height: 7mm;
+}
+
+.subband {
+  background: #ead9d1;
+  color: #493735;
+  text-align: center;
+  font-size: 7.8pt;
+  font-weight: bold;
+  height: 5mm;
+}
+
+.label {
+  font-weight: bold;
+  width: 19mm;
+}
+
+.identity td {
+  height: 8mm;
+}
+
+.identity .address {
+  height: 13mm;
+}
+
+.identity .job {
+  height: 9mm;
+}
+
+.complaint-space {
+  height: 16mm;
+}
+
+.status-space {
+  height: 11mm;
+}
+
+.demography td,
+.demography th {
+  font-size: 7.5pt;
+  padding: 2px 4px;
+}
+
+.demography .left-label {
+  width: 17.5%;
+  font-weight: bold;
+}
+
+.choice {
+  height: 8mm;
+  text-align: center;
+}
+
+.choice-head {
+  height: 7mm;
+  text-align: center;
+}
+
+.checks {
+  display: inline-flex;
+  gap: 2px;
+  vertical-align: middle;
+}
+
+.check {
+  display: inline-block;
+  width: 6mm;
+  height: 5mm;
+  border: 1px solid #9f918b;
+  background: white;
+}
+
+@page {
+  size: A4 landscape;
+  margin: 0;
+}
+
+@media print {
+  html, body {
+    width: 297mm;
+    height: 210mm;
+    margin: 0;
+    padding: 0;
+    background: white;
+  }
+
+  .toolbar {
+    display: none !important;
+  }
+
+  .page {
+    width: 297mm;
+    height: 210mm;
+    min-height: 210mm;
+    margin: 0;
+    padding: 5mm 6mm;
+    box-shadow: none;
+    background: white;
+  }
+
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+}
+
+@media screen and (max-width: 700px) {
+  .page {
+    margin: 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="toolbar">
+  <button onclick="window.print()">
+    CETAK / SIMPAN PDF
+  </button>
+</div>
+
+<main class="page">
+
+<h1>
+FORM PEMBAHARUAN PERINGKAT KESEJAHTERAAN KELUARGA NASIONAL
+</h1>
+
+<table class="identity">
+
+<colgroup>
+  <col style="width:9.5%">
+  <col style="width:40.5%">
+  <col style="width:9.5%">
+  <col style="width:40.5%">
+</colgroup>
+
+<tr>
+  <th class="band" colspan="4">
+    KETERANGAN DATA DIRI
+  </th>
+</tr>
+
+<tr>
+  <th class="subband" colspan="2">
+    IDENTITAS PELAPOR
+  </th>
+  <th class="subband" colspan="2">
+    IDENTITAS TERLAPOR
+  </th>
+</tr>
+
+<tr>
+  <td class="label">NAMA</td>
+  <td></td>
+  <td class="label">NAMA</td>
+  <td></td>
+</tr>
+
+<tr>
+  <td class="label">NIK</td>
+  <td></td>
+  <td class="label">NIK</td>
+  <td></td>
+</tr>
+
+<tr>
+  <td class="label">ALAMAT</td>
+  <td class="address"></td>
+  <td class="label">ALAMAT</td>
+  <td class="address"></td>
+</tr>
+
+<tr>
+  <td class="label">PEKERJAAN</td>
+  <td class="job"></td>
+  <td class="label">PEKERJAAN<br>UTAMA</td>
+  <td class="job"></td>
+</tr>
+
+<tr>
+  <td></td>
+  <td></td>
+  <td class="label">PENGHASILAN</td>
+  <td></td>
+</tr>
+
+<tr>
+  <td class="label">NO HP</td>
+  <td></td>
+  <td class="label">NO HP</td>
+  <td></td>
+</tr>
+
+<tr>
+  <th class="band" colspan="4">
+    KETERANGAN PENGADUAN
+  </th>
+</tr>
+
+<tr>
+  <td class="complaint-space" colspan="4"></td>
+</tr>
+
+<tr>
+  <th class="band" colspan="4">
+    KETERANGAN STATUS DESIL DTSEN
+  </th>
+</tr>
+
+<tr>
+  <td class="status-space" colspan="4"></td>
+</tr>
+
+<tr>
+  <th class="band" colspan="4">
+    KETERANGAN SOSIAL DAN EKONOMI KELUARGA
+  </th>
+</tr>
+
+<tr>
+  <th class="subband" colspan="4">
+    A. KETERANGAN DEMOGRAFI KELUARGA
+  </th>
+</tr>
+
+</table>
+
+<table class="demography">
+
+<colgroup>
+  <col style="width:17.5%">
+  <col style="width:16.5%">
+  <col style="width:16.5%">
+  <col style="width:16.5%">
+  <col style="width:16.5%">
+  <col style="width:16.5%">
+</colgroup>
+
+<tr>
+  <td class="left-label" rowspan="2">
+    Nomor urut anggota keluarga<br>
+    sesuai KK
+  </td>
+
+  <td class="choice">
+    <span class="checks"><i class="check"></i><i class="check"></i></span>
+  </td>
+  <td class="choice">
+    <span class="checks"><i class="check"></i><i class="check"></i></span>
+  </td>
+  <td class="choice">
+    <span class="checks"><i class="check"></i><i class="check"></i></span>
+  </td>
+  <td class="choice">
+    <span class="checks"><i class="check"></i><i class="check"></i></span>
+  </td>
+  <td class="choice">
+    <span class="checks"><i class="check"></i><i class="check"></i></span>
+  </td>
+</tr>
+
+<tr>
+  <td class="choice-head">01 Tinggal bersama keluarga</td>
+  <td class="choice-head">02 Meninggal</td>
+  <td class="choice-head">03 Tidak tinggal bersama/pindah wilayah</td>
+  <td class="choice-head">04 Tidak ditemukan</td>
+  <td class="choice-head"></td>
+</tr>
+
+<tr>
+  <td class="left-label">
+    Keterangan Keberadaan<br>keluarga
+  </td>
+  <td class="choice"><span class="checks"><i class="check"></i><i class="check"></i></span></td>
+  <td class="choice"><span class="checks"><i class="check"></i><i class="check"></i></span></td>
+  <td class="choice"><span class="checks"><i class="check"></i><i class="check"></i></span></td>
+  <td class="choice"><span class="checks"><i class="check"></i><i class="check"></i></span></td>
+  <td class="choice"><span class="checks"><i class="check"></i><i class="check"></i></span></td>
+</tr>
+
+<tr>
+  <td class="left-label">
+    Usia<br>*isi dengan angka
+  </td>
+  <td class="choice"><span class="checks"><i class="check"></i><i class="check"></i></span></td>
+  <td class="choice"><span class="checks"><i class="check"></i><i class="check"></i></span></td>
+  <td class="choice"><span class="checks"><i class="check"></i><i class="check"></i></span></td>
+  <td class="choice"><span class="checks"><i class="check"></i><i class="check"></i></span></td>
+  <td class="choice"><span class="checks"><i class="check"></i><i class="check"></i></span></td>
+</tr>
+
+<tr>
+  <td class="left-label">
+    Status hubungan keluarga
+  </td>
+  <td class="choice-head">01 Kepala keluarga</td>
+  <td class="choice-head">02 Istri/suami</td>
+  <td class="choice-head">03 Anak</td>
+  <td class="choice-head">04 Menantu<br>05 Cucu</td>
+  <td class="choice-head">
+    06 Orangtua/mertua<br>
+    07 Pembantu/sopir<br>
+    08 Lainnya
+  </td>
+</tr>
+
+<tr>
+  <td></td>
+  <td class="choice"><span class="checks"><i class="check"></i><i class="check"></i></span></td>
+  <td class="choice"><span class="checks"><i class="check"></i><i class="check"></i></span></td>
+  <td class="choice"><span class="checks"><i class="check"></i><i class="check"></i></span></td>
+  <td class="choice"><span class="checks"><i class="check"></i><i class="check"></i></span></td>
+  <td class="choice"><span class="checks"><i class="check"></i><i class="check"></i></span></td>
+</tr>
+
+</table>
+
+</main>
+
+</body>
+</html>
